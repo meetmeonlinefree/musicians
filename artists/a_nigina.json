@@ -2,7 +2,7 @@
   "id": "a_nigina",
   "name": "Nigina Amonqulova",
   "image_url": "https://i.ytimg.com/vi/jlzWSeGetyE/hqdefault.jpg?sqp=-oaymwEmCKgBEF5IWvKriqkDGQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAE=&rs=AOn4CLD-8nRtOSlvGU9FxTNW0Ho1yhIgVw",
-  "videosCount": 10,
+  "videosCount": 11,
   "videos": [
     {
       "id": "1",
@@ -103,6 +103,16 @@
       "video_url": "https://raw.githubusercontent.com/meetmeonlinefree/tmvideo/refs/heads/main/video/Nigina_Amonqulova_Ishq.mp4",
       "publishedAt": "2026-12-02",
       "durationSec": 381
+    },
+    {
+      "id": "11",
+      "artistId": "a_nigina",
+      "title": "Nigina Amonqulova - Dar Oghushi Tu",
+      "description": "Nigina Amonqulova - Dar Oghushi Tu",
+      "image_url": "https://i.ytimg.com/vi/InA42k73CRA/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCNy3FRhE4O9bzvRbwGOLh6QW4uDQ",
+      "video_url": "https://raw.githubusercontent.com/meetmeonlinefree/tmvideo/refs/heads/main/video/Nigina_Amonqulova_Dar_Oghushi_Tu.mp4",
+      "publishedAt": "2026-12-02",
+      "durationSec": 384
     }
   ]
 }
