@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-01T12:14:21.678Z",
+  "updatedAt": "2026-12-02T04:54:47.822Z",
   "artists": [
     {
       "id": "a_sadriddin",
@@ -326,6 +326,11 @@
       "id": "a_jahongir_zaripov",
       "name": "Jahongir Zaripov",
       "image_url": "https://yt3.ggpht.com/schdxa8gZyvCvdyOzQuK1w99VH5oFYdOC7UzfHS0gTR3J-_kJvl4R_fwmxQ4E9SusOgCow61=s176-c-k-c0x00ffffff-no-rj-mo"
+    },
+    {
+      "id": "a_bahrom_ghafuri",
+      "name": "Bahrom Ghafuri",
+      "image_url": "https://yt3.ggpht.com/Szwu7BfUzb0w3fM_T2qlQpeENIsu9fV6S9QQ4mRvPFNlp3d4faJ9fu2Ox0pwnXo0Xt3pNiOX3wg=s176-c-k-c0x00ffffff-no-rj-mo"
     }
   ]
 }
