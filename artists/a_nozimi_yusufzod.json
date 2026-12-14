@@ -2,7 +2,7 @@
   "id": "a_nozimi_yusufzod",
   "name": "Nozimi Yusufzod",
   "image_url": "https://yt3.ggpht.com/Hq1w2h2qfEE0BpimiIFJBziHlw-apWz71QGn_lfEPokoN6XP1_PZNbn-hOqCPCHB9SFDLZjANmc=s176-c-k-c0x00ffffff-no-rj-mo",
-  "videosCount": 4,
+  "videosCount": 5,
   "videos": [
     {
       "id": "1",
@@ -43,6 +43,16 @@
       "video_url": "https://raw.githubusercontent.com/meetmeonlinefree/tmvideo/refs/heads/main/video/Nozimi_Yusufzod_Tamom.mp4",
       "publishedAt": "2026-08-28",
       "durationSec": 179
+    },
+    {
+      "id": "5",
+      "artistId": "a_nozimi_yusufzod",
+      "title": "Нозими Юсуфзод - Ҷонам ба ту қурбон - 2026",
+      "description": "Нозими Юсуфзод - Ҷонам ба ту қурбон - 2026",
+      "image_url": "https://i.ytimg.com/vi/TMYvDAzlcWc/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBTjkY2VyIFh3v9g1zOMp9A4SlYqA",
+      "video_url": "https://raw.githubusercontent.com/meetmeonlinefree/tmvideo/refs/heads/main/video/Nozimi_Yusufzod_Jonam_ba_tu_Qurbon_2026.mp4",
+      "publishedAt": "2026-12-14",
+      "durationSec": 340
     }
   ]
 }
