@@ -2,7 +2,7 @@
   "id": "a_nozimi_yusufzod",
   "name": "Nozimi Yusufzod",
   "image_url": "https://yt3.ggpht.com/Hq1w2h2qfEE0BpimiIFJBziHlw-apWz71QGn_lfEPokoN6XP1_PZNbn-hOqCPCHB9SFDLZjANmc=s176-c-k-c0x00ffffff-no-rj-mo",
-  "videosCount": 5,
+  "videosCount": 6,
   "videos": [
     {
       "id": "1",
@@ -53,6 +53,16 @@
       "video_url": "https://raw.githubusercontent.com/meetmeonlinefree/tmvideo/refs/heads/main/video/Nozimi_Yusufzod_Jonam_ba_tu_Qurbon_2026.mp4",
       "publishedAt": "2026-12-14",
       "durationSec": 340
+    },
+    {
+      "id": "6",
+      "artistId": "a_nozimi_yusufzod",
+      "title": "Нозими Юсуфзод - Лейла",
+      "description": "Нозими Юсуфзод - Лейла",
+      "image_url": "https://yt3.ggpht.com/Hq1w2h2qfEE0BpimiIFJBziHlw-apWz71QGn_lfEPokoN6XP1_PZNbn-hOqCPCHB9SFDLZjANmc=s176-c-k-c0x00ffffff-no-rj-mo",
+      "video_url": "https://raw.githubusercontent.com/meetmeonlinefree/tmvideo/refs/heads/main/video/Nozimi_Yusufzod_Leyla.mp4",
+      "publishedAt": "2026-12-14",
+      "durationSec": 172
     }
   ]
 }
